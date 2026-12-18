@@ -12,9 +12,9 @@ GitOps:               Declarative configs, Git as source of truth, K8s reconcili
 Working with:         Claude Code, MCP, agentic workflows
 ──────────────────────────────────────────────────
 Public repos:  18       Followers:            10
-Total stars:   7        Commits (last year):  310
+Total stars:   7        Commits (last year):  311
 ──────────────────────────────────────────────────
-Updated: 2026-12-17 (auto-generated)
+Updated: 2026-12-18 (auto-generated)
 ```
 <!-- STATS:END -->
 
