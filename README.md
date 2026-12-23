@@ -11,10 +11,10 @@ CI/CD:                GitLab CI, GitHub Actions, Jenkins
 GitOps:               Declarative configs, Git as source of truth, K8s reconciliation
 Working with:         Claude Code, MCP, agentic workflows
 ──────────────────────────────────────────────────
-Public repos:  18       Followers:            10
-Total stars:   7        Commits (last year):  299
+Public repos:  18       Followers:            11
+Total stars:   7        Commits (last year):  296
 ──────────────────────────────────────────────────
-Updated: 2026-12-22 (auto-generated)
+Updated: 2026-12-23 (auto-generated)
 ```
 <!-- STATS:END -->
 
